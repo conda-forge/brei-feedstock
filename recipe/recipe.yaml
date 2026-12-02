@@ -1,5 +1,5 @@
 context:
-  version: "0.2.4"
+  version: "0.3.3"
   python_min: "3.11"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/b/brei/brei-${{ version }}.tar.gz
-  sha256: fb8a1f191a1c70a81a9df366c530e01938b8082e7198e898d4ea8eb53066fa92
+  sha256: 0994e18de4b3effb4b692a6de267857025cdf3b864edfba0a1f4b3a0b3fc8ee0
 
 build:
   number: 0
